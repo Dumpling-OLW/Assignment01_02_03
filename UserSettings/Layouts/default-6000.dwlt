@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 2560
     height: 1349
   m_ShowMode: 4
-  m_Title: Game
+  m_Title: Project
   m_RootView: {fileID: 6}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -262,7 +262,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 1
   m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: GameView
+  m_Name: SceneView
   m_EditorClassIdentifier: 
   m_Children: []
   m_Position:
@@ -273,13 +273,13 @@ MonoBehaviour:
     height: 746
   m_MinSize: {x: 202, y: 226}
   m_MaxSize: {x: 4002, y: 4026}
-  m_ActualView: {fileID: 19}
+  m_ActualView: {fileID: 17}
   m_Panes:
   - {fileID: 17}
   - {fileID: 19}
   - {fileID: 12}
-  m_Selected: 1
-  m_LastSelected: 0
+  m_Selected: 0
+  m_LastSelected: 1
 --- !u!114 &12
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -662,7 +662,7 @@ MonoBehaviour:
   m_LastFolders:
   - Assets/Scenes
   m_LastFoldersGridSize: -1
-  m_LastProjectPath: D:\GameDev\Simulators\Semester_1\Assignment01_02_03
+  m_LastProjectPath: D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
@@ -736,9 +736,8 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs:
-    - m_Data: 21916
-    m_LastClickedInstanceID: 21916
+    m_SelectedInstanceIDs: []
+    m_LastClickedInstanceID: 0
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs:
     - m_Data: 63610
@@ -869,15 +868,18 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs:
-      - m_Data: 21916
+      m_SelectedIDs: []
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -3576
-      - m_Data: -2860
-      - m_Data: -1800
+      - m_Data: -9194
+      - m_Data: -8790
+      - m_Data: -5208
+      - m_Data: -1810
       - m_Data: -1276
+      - m_Data: 38464
+      - m_Data: 38486
+      - m_Data: 38610
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1414,9 +1416,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 0.028417245, y: 7.5288696, z: -15.795538}
+    m_Target: {x: 0.016380072, y: 2.725, z: -0.057720006}
     speed: 2
-    m_Value: {x: 0.028417245, y: 7.5288696, z: -15.795538}
+    m_Value: {x: 0.01638007, y: 2.725, z: -0.05772022}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1462,13 +1464,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: -0.19367553, y: -0.062644474, z: 0.012393003, w: -0.97899425}
+    m_Target: {x: -0.09026907, y: -0.3430891, z: 0.033143353, w: -0.9343766}
     speed: 2
-    m_Value: {x: -0.1936738, y: -0.062643915, z: 0.0123928925, w: -0.9789855}
+    m_Value: {x: -0.090268314, y: -0.34308624, z: 0.033143077, w: -0.9343688}
   m_Size:
-    m_Target: 0.7242723
+    m_Target: 3.5580928
     speed: 2
-    m_Value: 0.7242723
+    m_Value: 3.5580926
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1613,7 +1615,7 @@ MonoBehaviour:
     m_HSlider: 0
     m_VSlider: 0
     m_IgnoreScrollWheelUntilClicked: 0
-    m_EnableMouseInput: 1
+    m_EnableMouseInput: 0
     m_EnableSliderZoomHorizontal: 0
     m_EnableSliderZoomVertical: 0
     m_UniformScale: 1

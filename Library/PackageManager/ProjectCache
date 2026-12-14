@@ -1,6 +1,6 @@
 m_ProjectFiles:
   m_ManifestFileStatus:
-    m_FilePath: D:/GameDev/Simulators/Semester_1/Assignment01_02_03/Packages/manifest.json
+    m_FilePath: D:/GameDev/Simulators/Simulators_Semester_1/Assignment01_02_03/Packages/manifest.json
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
@@ -8,7 +8,7 @@ m_ProjectFiles:
       ticks: 639282431722291418
     m_Hash: 1773863049
   m_LockFileStatus:
-    m_FilePath: D:/GameDev/Simulators/Semester_1/Assignment01_02_03/Packages/packages-lock.json
+    m_FilePath: D:/GameDev/Simulators/Simulators_Semester_1/Assignment01_02_03/Packages/packages-lock.json
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
@@ -19,29 +19,29 @@ m_EmbeddedPackageManifests:
   m_ManifestsStatus: {}
 m_LocalPackages:
   m_LocalFileStatus:
-  - m_FilePath: D:\GameDev\Simulators\Semester_1\Assignment01_02_03\Packages\com.unity.inputsystem-1.14.2.tgz/package.json
+  - m_FilePath: D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03\Packages\com.unity.inputsystem-1.14.2.tgz/package.json
     m_PathExists: 0
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
       ticks: 0
     m_Hash: 0
-  - m_FilePath: D:\GameDev\Simulators\Semester_1\Assignment01_02_03\Packages\com.unity.inputsystem-1.14.2.tgz
+  - m_FilePath: D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03\Packages\com.unity.inputsystem-1.14.2.tgz
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
       ticks: 639282431304266209
     m_Hash: 2027812906
-m_ProjectPath: D:/GameDev/Simulators/Semester_1/Assignment01_02_03/Packages
+m_ProjectPath: D:/GameDev/Simulators/Simulators_Semester_1/Assignment01_02_03/Packages
 m_EditorVersion: 6000.3.10f1 (e35f0c77bd8e)
 m_ResolvedPackages:
-- packageId: com.unity.inputsystem@file:D:\GameDev\Simulators\Semester_1\Assignment01_02_03\Packages\com.unity.inputsystem-1.14.2.tgz
+- packageId: com.unity.inputsystem@file:D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03\Packages\com.unity.inputsystem-1.14.2.tgz
   testable: 0
   isDirectDependency: 1
   version: 1.14.2
   source: 6
-  resolvedPath: D:\GameDev\Simulators\Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.inputsystem@e04943e6e10e
+  resolvedPath: D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.inputsystem@e04943e6e10e
   assetPath: Packages/com.unity.inputsystem
   name: com.unity.inputsystem
   displayName: Input System
@@ -222,7 +222,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: D:\GameDev\Simulators\Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.adaptiveperformance
+  resolvedPath: D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.adaptiveperformance
   assetPath: Packages/com.unity.modules.adaptiveperformance
   name: com.unity.modules.adaptiveperformance
   displayName: Adaptive Performance
@@ -316,7 +316,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: D:\GameDev\Simulators\Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.audio
+  resolvedPath: D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.audio
   assetPath: Packages/com.unity.modules.audio
   name: com.unity.modules.audio
   displayName: Audio
@@ -404,7 +404,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: D:\GameDev\Simulators\Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.imageconversion
+  resolvedPath: D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.imageconversion
   assetPath: Packages/com.unity.modules.imageconversion
   name: com.unity.modules.imageconversion
   displayName: Image Conversion
@@ -492,7 +492,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: D:\GameDev\Simulators\Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.imgui
+  resolvedPath: D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.imgui
   assetPath: Packages/com.unity.modules.imgui
   name: com.unity.modules.imgui
   displayName: IMGUI
@@ -580,7 +580,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: D:\GameDev\Simulators\Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.physics
+  resolvedPath: D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.physics
   assetPath: Packages/com.unity.modules.physics
   name: com.unity.modules.physics
   displayName: Physics
@@ -668,7 +668,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: D:\GameDev\Simulators\Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.uielements
+  resolvedPath: D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.uielements
   assetPath: Packages/com.unity.modules.uielements
   name: com.unity.modules.uielements
   displayName: UIElements
@@ -776,7 +776,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: D:\GameDev\Simulators\Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.vectorgraphics
+  resolvedPath: D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.vectorgraphics
   assetPath: Packages/com.unity.modules.vectorgraphics
   name: com.unity.modules.vectorgraphics
   displayName: Vector Graphics
@@ -883,7 +883,7 @@ m_ResolvedPackages:
   isDirectDependency: 0
   version: 1.0.0
   source: 2
-  resolvedPath: D:\GameDev\Simulators\Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.ui
+  resolvedPath: D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.ui
   assetPath: Packages/com.unity.modules.ui
   name: com.unity.modules.ui
   displayName: UI
@@ -971,7 +971,7 @@ m_ResolvedPackages:
   isDirectDependency: 0
   version: 1.0.0
   source: 2
-  resolvedPath: D:\GameDev\Simulators\Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.jsonserialize
+  resolvedPath: D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.jsonserialize
   assetPath: Packages/com.unity.modules.jsonserialize
   name: com.unity.modules.jsonserialize
   displayName: JSONSerialize
@@ -1059,7 +1059,7 @@ m_ResolvedPackages:
   isDirectDependency: 0
   version: 1.0.0
   source: 2
-  resolvedPath: D:\GameDev\Simulators\Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.hierarchycore
+  resolvedPath: D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.hierarchycore
   assetPath: Packages/com.unity.modules.hierarchycore
   name: com.unity.modules.hierarchycore
   displayName: Hierarchy Core
@@ -1147,7 +1147,7 @@ m_ResolvedPackages:
   isDirectDependency: 0
   version: 1.0.0
   source: 2
-  resolvedPath: D:\GameDev\Simulators\Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.subsystems
+  resolvedPath: D:\GameDev\Simulators\Simulators_Semester_1\Assignment01_02_03\Library\PackageCache\com.unity.modules.subsystems
   assetPath: Packages/com.unity.modules.subsystems
   name: com.unity.modules.subsystems
   displayName: Subsystems

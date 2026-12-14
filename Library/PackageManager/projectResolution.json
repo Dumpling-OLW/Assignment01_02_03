@@ -1,19 +1,19 @@
 {
   "context": {
-    "projectPath": "D:/GameDev/Simulators/Semester_1/Assignment01_02_03/Packages",
+    "projectPath": "D:/GameDev/Simulators/Simulators_Semester_1/Assignment01_02_03/Packages",
     "unityVersion": "6000.3.10f1"
   },
   "inputs": [
-    "D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Packages\\manifest.json",
-    "D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Packages\\packages-lock.json",
+    "D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Packages\\manifest.json",
+    "D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Packages\\packages-lock.json",
     "C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\BuiltInPackagesCombined.sha1",
-    "D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Packages\\com.unity.inputsystem-1.14.2.tgz"
+    "D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Packages\\com.unity.inputsystem-1.14.2.tgz"
   ],
   "outputs": {
-    "com.unity.inputsystem@file:D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Packages\\com.unity.inputsystem-1.14.2.tgz": {
+    "com.unity.inputsystem@file:D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Packages\\com.unity.inputsystem-1.14.2.tgz": {
       "name": "com.unity.inputsystem",
       "displayName": "Input System",
-      "resolvedPath": "D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.inputsystem@e04943e6e10e",
+      "resolvedPath": "D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.inputsystem@e04943e6e10e",
       "fingerprint": "e04943e6e10efaa73cbc197c8f647410",
       "editorCompatibility": "2021.3.0a1",
       "version": "1.14.2",
@@ -23,7 +23,7 @@
     "com.unity.modules.adaptiveperformance@1.0.0": {
       "name": "com.unity.modules.adaptiveperformance",
       "displayName": "Adaptive Performance",
-      "resolvedPath": "D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.adaptiveperformance",
+      "resolvedPath": "D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.adaptiveperformance",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -31,7 +31,7 @@
     "com.unity.modules.audio@1.0.0": {
       "name": "com.unity.modules.audio",
       "displayName": "Audio",
-      "resolvedPath": "D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.audio",
+      "resolvedPath": "D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.audio",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -39,7 +39,7 @@
     "com.unity.modules.imageconversion@1.0.0": {
       "name": "com.unity.modules.imageconversion",
       "displayName": "Image Conversion",
-      "resolvedPath": "D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.imageconversion",
+      "resolvedPath": "D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.imageconversion",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -47,7 +47,7 @@
     "com.unity.modules.imgui@1.0.0": {
       "name": "com.unity.modules.imgui",
       "displayName": "IMGUI",
-      "resolvedPath": "D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.imgui",
+      "resolvedPath": "D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.imgui",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -55,7 +55,7 @@
     "com.unity.modules.physics@1.0.0": {
       "name": "com.unity.modules.physics",
       "displayName": "Physics",
-      "resolvedPath": "D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.physics",
+      "resolvedPath": "D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.physics",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -63,7 +63,7 @@
     "com.unity.modules.uielements@1.0.0": {
       "name": "com.unity.modules.uielements",
       "displayName": "UIElements",
-      "resolvedPath": "D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.uielements",
+      "resolvedPath": "D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.uielements",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -71,7 +71,7 @@
     "com.unity.modules.vectorgraphics@1.0.0": {
       "name": "com.unity.modules.vectorgraphics",
       "displayName": "Vector Graphics",
-      "resolvedPath": "D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.vectorgraphics",
+      "resolvedPath": "D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.vectorgraphics",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -79,7 +79,7 @@
     "com.unity.modules.ui@1.0.0": {
       "name": "com.unity.modules.ui",
       "displayName": "UI",
-      "resolvedPath": "D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.ui",
+      "resolvedPath": "D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.ui",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -87,7 +87,7 @@
     "com.unity.modules.jsonserialize@1.0.0": {
       "name": "com.unity.modules.jsonserialize",
       "displayName": "JSONSerialize",
-      "resolvedPath": "D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.jsonserialize",
+      "resolvedPath": "D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.jsonserialize",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -95,7 +95,7 @@
     "com.unity.modules.hierarchycore@1.0.0": {
       "name": "com.unity.modules.hierarchycore",
       "displayName": "Hierarchy Core",
-      "resolvedPath": "D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.hierarchycore",
+      "resolvedPath": "D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.hierarchycore",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -103,7 +103,7 @@
     "com.unity.modules.subsystems@1.0.0": {
       "name": "com.unity.modules.subsystems",
       "displayName": "Subsystems",
-      "resolvedPath": "D:\\GameDev\\Simulators\\Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.subsystems",
+      "resolvedPath": "D:\\GameDev\\Simulators\\Simulators_Semester_1\\Assignment01_02_03\\Library\\PackageCache\\com.unity.modules.subsystems",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
