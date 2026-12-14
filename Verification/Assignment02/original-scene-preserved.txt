@@ -1,0 +1,3 @@
+PASS: All 36 protected files from assignment 1 are byte-for-byte unchanged (SHA-256).
+Includes original scene, scripts, prefabs, materials, and package manifest/lock.
+PASS: Assignment 1 regression checks also passed after adding assignment 2.

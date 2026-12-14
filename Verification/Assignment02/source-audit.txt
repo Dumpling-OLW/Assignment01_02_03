@@ -1,0 +1,12 @@
+Source audit completed: 2026-10-22.
+PASS: A new full-airspeed regression test failed against the previous implementation.
+PASS: Corrected wing and tail q = 0.5*rho*|relative velocity|^2.
+PASS: 20 assignment-2 checks, including full velocity, crosswind, tail pressure, and 30 s native flight.
+PASS: 15 real Play Mode checks.
+PASS: 10 assignment-1 regression groups.
+PASS: 26 delivered script/scene/prefab/input files match isolated test project exactly.
+PASS: 36 protected assignment-1 gameplay/scene/prefab/material/package files unchanged.
+Review: first scene builder now preserves other build scene entries.
+See Docs/SourceAudit_01_02.md for source path, code origins and intentional differences.
+Tests ran in a separate source-identical Unity project because the main project was already open.
+No screen or physical Windows input control was used.

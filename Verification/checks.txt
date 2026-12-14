@@ -1,0 +1,10 @@
+PASS: Scene, prefab references and components resolve
+PASS: Preview timestep matches Unity physics
+PASS: Stationary cannon; power/elevation/yaw; live preview; barrel alignment; limits; rear camera
+PASS: 40 random shots: ranges, preview synchronization, Rigidbody and collider scale
+PASS: 40 targets: random mass/radius, Rigidbody, horizontal velocity and collider scale
+PASS: SphereCast clips the preview at the ground using projectile radius
+PASS: Preview matches real PhysX simulation: m=0,5, r=0,08; max error=0,000000 m
+PASS: Preview matches real PhysX simulation: m=3, r=0,22; max error=0,000000 m
+PASS: Shot/hit counters reject repeated projectile and target hits
+PASS: Mass/radius range experiment exported

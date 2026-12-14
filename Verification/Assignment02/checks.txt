@@ -1,0 +1,20 @@
+PASS: Modular aircraft prefab exists
+PASS: Mass 450 kg; native Rigidbody with gravity
+PASS: Damping in required range
+PASS: Interpolation, continuous collisions, lowered COM
+PASS: All five required modules and two independent wings/tails
+PASS: Plane action map: four Value axes, brake and reset buttons
+PASS: AoA uses signed forward/up projections
+PASS: Linear CL then substantial lift loss above 16 degrees
+PASS: Drag grows with angle of attack
+PASS: Wing uses full airspeed for q; AoA keeps forward/up projections
+PASS: Crosswind contributes through velocity minus wind
+PASS: Both tail modules use full relative airspeed for dynamic pressure
+PASS: Lift scales with speed squared
+PASS: No artificial lift at zero airspeed
+PASS: Engine 3.5 kN with smooth throttle response
+PASS: Differential wing lift rolls aircraft in both directions
+PASS: Horizontal tail produces pitch moments in both directions
+PASS: Vertical tail produces yaw moments in both directions
+PASS: Native PhysX: 30 seconds neutral flight remains airborne and stable
+PASS: Both assignments remain in build scene list

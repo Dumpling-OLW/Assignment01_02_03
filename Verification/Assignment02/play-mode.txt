@@ -1,0 +1,16 @@
+PASS: Airborne start and enabled Plane action map
+PASS: W/up, A and Q produce negative pitch, roll and yaw actions
+PASS: Down arrow is an alternative positive pitch binding
+PASS: S pulls up through horizontal tail forces
+PASS: D rolls right via differential wing lift
+PASS: E yaws right through vertical tail forces
+PASS: Shift increases throttle with delayed engine response
+PASS: Ctrl decreases throttle
+PASS: Space adds aerodynamic brake drag
+PASS: Released actions return to neutral
+PASS: R restarts the flight and resets throttle
+PASS: HUD samples finite telemetry and approximately 1 G supported flight
+PASS: Follow camera stays behind the aircraft
+PASS: High AoA produces physical lift loss and stall indication
+PASS: Reset restores normal flight after stall
+ASSIGNMENT02_PLAY_CHECKS_PASSED
