@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 2560
     height: 1349
   m_ShowMode: 4
-  m_Title: Game
+  m_Title: Scene
   m_RootView: {fileID: 6}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -69,8 +69,8 @@ MonoBehaviour:
     y: 0
     width: 586
     height: 1293
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 276, y: 76}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 15}
   m_Panes:
   - {fileID: 15}
@@ -669,15 +669,14 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_Data: 24304
+    - m_Data: 23822
     m_LastClickedID:
-      m_Data: 24304
+      m_Data: 23822
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 24184
-    - m_Data: 24278
-    - m_Data: 24294
-    - m_Data: 24296
+    - m_Data: 23716
+    - m_Data: 23808
+    - m_Data: 23824
     - m_Data: 1000000000
     - m_Data: 2147483647
     m_RenameOverlay:
@@ -712,7 +711,7 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 24184
+    - m_Data: 23716
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -739,10 +738,9 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs:
-    - m_Data: 31406
-    m_LastClickedInstanceID: 31406
-    m_HadKeyboardFocusLastEvent: 1
+    m_SelectedInstanceIDs: []
+    m_LastClickedInstanceID: 0
+    m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs:
     - m_Data: 63610
     - m_Data: 54348
@@ -872,15 +870,11 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs:
-      - m_Data: 31406
+      m_SelectedIDs: []
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -10208
-      - m_Data: -4696
-      - m_Data: -1368
-      - m_Data: 26670
+      - m_Data: -1276
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1417,9 +1411,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 32.49045, y: 0.111009136, z: -0.07332883}
+    m_Target: {x: 35, y: 0.40894288, z: -0.000000059604645}
     speed: 2
-    m_Value: {x: 32.49045, y: 0.111009136, z: -0.07332883}
+    m_Value: {x: 35, y: 0.40894288, z: -0.000000059604645}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1465,13 +1459,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: -0.42573693, y: 0.012746571, z: -0.0060267095, w: -0.90477145}
+    m_Target: {x: -0.0878235, y: -0.6342442, z: 0.07278377, w: -0.7647133}
     speed: 2
-    m_Value: {x: -0.42572373, y: 0.012746176, z: -0.0060265227, w: -0.90474343}
+    m_Value: {x: -0.088967636, y: -0.6341145, z: 0.07373282, w: -0.7645568}
   m_Size:
-    m_Target: 11.711002
+    m_Target: 0.92830634
     speed: 2
-    m_Value: 11.711002
+    m_Value: 0.9720485
   m_Ortho:
     m_Target: 0
     speed: 2
